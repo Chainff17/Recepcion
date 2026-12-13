@@ -1,0 +1,508 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Guía digital de Esplendor Cervantes en Montevideo: servicios del hotel, cenas show, tours, bodegas y traslados."><meta name="theme-color" content="#80634f"><title>Esplendor Cervantes | Tu estadía</title><style>
+@font-face{font-family:Lora;src:url('fonts/Lora.ttf') format('truetype');font-weight:400 700;font-style:normal;font-display:swap}@font-face{font-family:Lora;src:url('fonts/Lora-Italic.ttf') format('truetype');font-weight:400 700;font-style:italic;font-display:swap}
+@font-face{font-family:Carlito;src:url('fonts/Carlito.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:Carlito;src:url('fonts/Carlito-Bold.ttf') format('truetype');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:Carlito;src:url('fonts/Carlito-Italic.ttf') format('truetype');font-weight:400;font-style:italic;font-display:swap}
+
+:root{
+  --brown:#80634f;
+  --brown-deep:#6f5241;
+  --gold:#b49a6b;
+  --gold-light:#e4d3b5;
+  --bg:#f5f0e4;
+  --paper:#ffffff;
+  --ink:#24221f;
+  --muted:#696661;
+  --line:#e2d8c9;
+  --label:#856a3a;
+  --shadow:0 14px 34px rgba(112,82,65,.09);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font:15px/1.6 Carlito,Arial,sans-serif;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+a{color:inherit;text-decoration:none}
+button{cursor:pointer}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{
+  outline:2px solid var(--gold);
+  outline-offset:3px;
+}
+
+/* Masthead */
+.top{
+  background:var(--brown);
+  color:#f5f0e4;
+  text-align:center;
+  font:700 10px/1.2 Carlito,Arial,sans-serif;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  padding:9px 16px;
+}
+.header{background:var(--brown);border-bottom:1px solid rgba(228,211,176,.2)}
+.header-inner{
+  max-width:1200px;
+  margin:0 auto;
+  padding:0 28px;
+  height:82px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:24px;
+}
+.logo{
+  color:#f5f0e4;
+  font-family:Lora,Georgia,serif;
+  font-weight:700;
+  font-size:24px;
+  letter-spacing:.12em;
+  line-height:1;
+  white-space:nowrap;
+}
+.logo small{
+  display:block;
+  margin-top:7px;
+  color:var(--gold-light);
+  font:700 9px/1.3 Carlito,Arial,sans-serif;
+  letter-spacing:.24em;
+  text-transform:uppercase;
+}
+.nav{display:flex;align-items:center;gap:30px;font-size:12px;font-weight:700}
+.nav a{padding:6px 0;border-bottom:1px solid transparent;transition:color .18s ease,border-color .18s ease}
+.nav a:hover{color:var(--gold-light);border-bottom-color:var(--gold)}
+.languages{display:flex;align-items:center;padding:3px;border:1px solid var(--gold-light);border-radius:30px;background:rgba(255,255,255,.04)}
+.languages button{
+  border:0;
+  background:none;
+  color:#f5f0e4;
+  font:700 10px/1 Carlito,Arial,sans-serif;
+  letter-spacing:.06em;
+  padding:9px 11px;
+  border-radius:20px;
+  transition:background .18s ease,color .18s ease;
+}
+.languages button:hover{color:var(--gold-light)}
+.languages button.active{background:var(--gold);color:#4a3b31}
+
+/* Hero */
+.hero{background:var(--brown);color:#fff;overflow:hidden}
+.hero-inner{
+  position:relative;
+  max-width:1200px;
+  min-height:430px;
+  margin:0 auto;
+  padding:84px 28px 92px;
+}
+.hero-inner:after{
+  content:'✳';
+  position:absolute;
+  right:1%;
+  top:-150px;
+  font:470px Georgia,serif;
+  color:rgba(228,211,176,.16);
+  pointer-events:none;
+}
+.hero-inner>*{position:relative;z-index:1}
+.hero .eyebrow{
+  display:block;
+  color:var(--gold-light);
+  font:700 10px/1.3 Carlito,Arial,sans-serif;
+  letter-spacing:.24em;
+  text-transform:uppercase;
+}
+.hero h1{
+  max-width:780px;
+  margin:18px 0 16px;
+  color:#fff;
+  font-family:Lora,Georgia,serif;
+  font-weight:700;
+  font-size:62px;
+  line-height:1.04;
+  letter-spacing:-.045em;
+}
+.hero h1 em{color:var(--gold-light);font-weight:400}
+.hero p{color:#e3d6c8;max-width:460px;font-size:15px}
+.hero .btn{
+  display:inline-flex;
+  align-items:center;
+  gap:12px;
+  border:0;
+  border-radius:4px;
+  background:#f5f0e4;
+  color:#574637;
+  padding:14px 18px;
+  font:700 11px/1 Carlito,Arial,sans-serif;
+  letter-spacing:.06em;
+  text-transform:uppercase;
+  transition:background .18s ease;
+}
+.hero .btn:hover{background:#fff}
+.hero .btn.alt{background:transparent;border:1px solid var(--gold-light);color:#fff;margin-left:8px}
+.hero .btn.alt:hover{background:rgba(255,255,255,.08)}
+
+/* Shared buttons */
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+  border:0;
+  border-radius:4px;
+  background:var(--brown);
+  color:#fff;
+  padding:14px 20px;
+  font:700 11px/1 Carlito,Arial,sans-serif;
+  letter-spacing:.06em;
+  text-transform:uppercase;
+  transition:background .18s ease;
+}
+.btn:hover{background:var(--brown-deep)}
+.btn.alt{background:#fff;color:var(--brown);margin-left:8px}
+
+/* Quick shortcuts */
+.quick{
+  position:relative;
+  z-index:2;
+  max-width:1200px;
+  margin:-38px auto 0;
+  padding:0;
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:10px;
+  box-shadow:var(--shadow);
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+}
+.quick a{
+  display:flex;
+  align-items:center;
+  gap:14px;
+  min-width:0;
+  padding:20px 22px;
+  border-right:1px solid var(--line);
+}
+.quick a:last-child{border-right:0}
+.quick .circle{
+  width:40px;
+  height:40px;
+  flex:0 0 40px;
+  display:grid;
+  place-items:center;
+  border-radius:50%;
+  background:#f5f0e4;
+  border:1px solid var(--gold-light);
+  color:var(--label);
+  font-size:18px;
+}
+.quick b{display:block;font-size:11px;font-weight:700;letter-spacing:.04em}
+.quick small{display:block;margin-top:2px;color:var(--muted);font-size:11px;line-height:1.4}
+
+/* Sections */
+.section{padding-top:82px}
+.heading{
+  position:relative;
+  margin:0 -28px 28px;
+  padding:26px 28px 24px;
+  background:var(--brown);
+  color:#fff;
+  border-top:3px solid var(--gold);
+  border-bottom:3px solid var(--gold);
+  text-align:center;
+}
+.heading .tag{display:block;margin-bottom:10px;color:var(--gold-light)}
+.heading h2{
+  margin:0;
+  color:#fff;
+  font-family:Lora,Georgia,serif;
+  font-weight:700;
+  font-size:30px;
+  line-height:1.1;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+}
+.heading p{
+  max-width:640px;
+  margin:10px auto 0;
+  color:#e3d6c8;
+  font-size:13px;
+  line-height:1.5;
+}
+
+/* Grids and cards */
+.grid{display:grid;gap:16px}
+.services{grid-template-columns:repeat(5,1fr)}
+.card{background:var(--paper);border:1px solid #e0d2bd;border-radius:8px;padding:24px}
+.service{min-height:162px}
+.service .sym{
+  width:44px;
+  height:44px;
+  display:grid;
+  place-items:center;
+  border-radius:50%;
+  background:#f5f0e4;
+  border:1px solid var(--gold-light);
+  color:var(--label);
+  font-size:20px;
+}
+.service b{
+  display:block;
+  margin-top:16px;
+  color:var(--label);
+  font:700 10px/1.3 Carlito,Arial,sans-serif;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+}
+.service small{
+  display:block;
+  margin-top:5px;
+  color:var(--ink);
+  font-family:Lora,Georgia,serif;
+  font-size:15px;
+  font-weight:600;
+  line-height:1.3;
+}
+.wifi-note{
+  margin:16px 0 0;
+  text-align:center;
+  color:var(--label);
+  font:700 10px/1.3 Carlito,Arial,sans-serif;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+}
+.two{grid-template-columns:repeat(2,1fr)}
+.three{grid-template-columns:repeat(3,1fr)}
+.card h3{
+  margin:10px 0 12px;
+  color:var(--ink);
+  font-family:Lora,Georgia,serif;
+  font-weight:700;
+  font-size:26px;
+  line-height:1.15;
+  letter-spacing:-.02em;
+}
+.card p{color:var(--muted);font-size:13px;line-height:1.55}
+.tag{
+  display:inline-block;
+  color:var(--label);
+  font:700 10px/1.3 Carlito,Arial,sans-serif;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+}
+.badge{
+  float:right;
+  padding:5px 10px;
+  border-radius:20px;
+  background:#f5f0e4;
+  color:var(--label);
+  font:700 10px/1 Carlito,Arial,sans-serif;
+  letter-spacing:.04em;
+}
+.row{
+  display:flex;
+  justify-content:space-between;
+  gap:12px;
+  padding:12px 0;
+  border-top:1px solid var(--line);
+  color:var(--muted);
+  font-size:12px;
+}
+.row strong{
+  white-space:nowrap;
+  color:var(--ink);
+  font-family:Lora,Georgia,serif;
+  font-weight:700;
+  font-size:19px;
+  line-height:1;
+}
+.note{margin:12px 0 0;color:var(--muted);font-size:11px;font-style:italic;line-height:1.5}
+.num{font-family:Lora,Georgia,serif;font-style:italic;font-size:32px;line-height:1;color:#b9a17e}
+.price{font-family:Lora,Georgia,serif;font-weight:700;font-size:24px;color:var(--ink)}
+
+/* Mobility band */
+.band{
+  max-width:1200px;
+  margin:82px 0 0;
+  padding:38px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:24px;
+  background:var(--brown);
+  color:#fff;
+  border-top:3px solid var(--gold);
+  border-radius:10px;
+}
+.band .tag{color:#e4d3b5}
+.band h2{
+  margin:6px 0;
+  font-family:Lora,Georgia,serif;
+  font-weight:700;
+  font-size:32px;
+  line-height:1.1;
+}
+.band p{max-width:540px;margin:0;color:#e3d6c8;font-size:13px}
+.band .btn{flex:0 0 auto;background:#f5f0e4;color:#574637}
+.band .btn:hover{background:#fff}
+
+/* Request */
+.request{margin-top:82px;padding:70px 0;background:#f2ebdf}
+.request-grid{
+  max-width:1200px;
+  margin:0 auto;
+  padding:0 28px;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:60px;
+  align-items:start;
+}
+.request h2{
+  margin:12px 0;
+  font-family:Lora,Georgia,serif;
+  font-weight:700;
+  font-size:38px;
+  line-height:1.1;
+}
+.request p{color:var(--muted);font-size:13px;line-height:1.6}
+.form{
+  max-width:620px;
+  padding:28px;
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:8px;
+}
+label{
+  display:block;
+  margin-bottom:13px;
+  color:var(--label);
+  font:700 10px/1.3 Carlito,Arial,sans-serif;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+}
+input,select,textarea{
+  width:100%;
+  display:block;
+  margin-top:5px;
+  padding:12px;
+  border:1px solid #dfd4c6;
+  border-radius:4px;
+  background:#fff;
+  color:var(--ink);
+  font:13px/1.5 Carlito,Arial,sans-serif;
+}
+textarea{min-height:100px;resize:vertical}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form .btn{width:100%;margin-top:8px}
+.form .note{margin-top:16px}
+
+/* Footer */
+.footer{
+  padding:42px 0;
+  background:var(--brown);
+  color:#e8dccd;
+  border-top:3px solid var(--gold);
+}
+.footer .wrap{
+  max-width:1200px;
+  margin:0 auto;
+  padding:0 28px;
+  display:flex;
+  justify-content:space-between;
+  gap:28px;
+}
+.footer b{color:#fff;font-family:Lora,Georgia,serif;font-size:13px;letter-spacing:.12em}
+.footer a{color:var(--gold-light)}
+.footer a:hover{color:#fff}
+
+/* Floating WhatsApp */
+.floating{
+  position:fixed;
+  right:20px;
+  bottom:20px;
+  z-index:20;
+  padding:13px 18px;
+  border:1px solid rgba(228,211,176,.45);
+  border-radius:30px;
+  background:var(--brown);
+  color:#fff;
+  font:700 11px/1 Carlito,Arial,sans-serif;
+  letter-spacing:.04em;
+  box-shadow:0 12px 32px rgba(0,0,0,.18);
+  transition:background .18s ease;
+}
+.floating:hover{background:var(--brown-deep)}
+
+/* Tablet */
+@media(max-width:1024px){
+  .header-inner{height:76px;padding:0 22px}
+  .hero-inner{padding:76px 22px 84px}
+  .hero h1{font-size:54px}
+  .section{padding-top:74px}
+  .heading{margin:0 -22px 26px;padding:24px 22px 22px}
+  .heading h2{font-size:28px}
+  .band{margin-top:74px}
+  .request{margin-top:74px}
+}
+
+/* Small tablet */
+@media(max-width:900px){
+  .nav{display:none}
+  .header-inner{height:70px}
+  .hero-inner{min-height:auto;padding:78px 22px 86px}
+  .hero h1{font-size:48px}
+  .quick{grid-template-columns:repeat(2,1fr)}
+  .services{grid-template-columns:repeat(3,1fr)}
+  .two,.three{grid-template-columns:1fr}
+  .request-grid{grid-template-columns:1fr;gap:36px}
+  .request .form{max-width:620px}
+}
+
+/* Mobile */
+@media(max-width:800px){
+  .quick{display:none}
+  .services{grid-template-columns:repeat(2,1fr)}
+  .services .card:last-child{grid-column:1/-1}
+  .two,.three{grid-template-columns:1fr}
+  .band{display:block;padding:32px 24px}
+  .band .btn{margin-top:22px}
+  .footer .wrap{display:block}
+  .footer .wrap span{display:block;margin-bottom:14px}
+  .request{padding:58px 0}
+  .request-grid{padding:0 22px}
+}
+
+@media(max-width:550px){
+  .top{font-size:9px;letter-spacing:.14em}
+  .header-inner{padding:0 18px}
+  .logo{font-size:20px}
+  .logo small{font-size:8px}
+  .languages button{padding:8px 10px}
+  .hero-inner{padding:64px 20px 78px}
+  .hero h1{font-size:40px}
+  .hero p{font-size:14px}
+  .hero .btn{padding:13px 16px}
+  .hero-inner:after{display:none}
+  .section{padding-top:64px}
+  .heading{margin:0 -18px 24px;padding:22px 18px 20px}
+  .heading h2{font-size:24px;letter-spacing:.08em}
+  .heading p{font-size:12px}
+  .services{grid-template-columns:1fr}
+  .services .card:last-child{grid-column:auto}
+  .card{padding:21px}
+  .band{padding:28px 20px;margin-top:64px}
+  .request{margin-top:64px;padding:50px 0}
+  .request-grid{padding:0 18px}
+  .fields{grid-template-columns:1fr}
+  .footer{padding:34px 0}
+  .footer .wrap{padding:0 18px}
+  .floating{right:16px;bottom:16px}
+}
+
+</style></head><body><div class="top" data-i="top"></div><header class="header"><div class="header-inner"><a class="logo" href="#">ESPLENDOR<small>CERVANTES · MONTEVIDEO</small></a><nav class="nav"><a href="#servicios" data-i="servicesNav"></a><a href="#experiencias" data-i="expNav"></a><a href="#tours">City tours</a><a href="#solicitud" data-i="requestNav"></a></nav><div class="languages"><button id="es" onclick="setLang('es')" aria-label="Español">ES</button><button id="en" onclick="setLang('en')" aria-label="English">EN</button><button id="pt" onclick="setLang('pt')" aria-label="Português">PT</button></div></div></header><section class="hero"><div class="hero-inner"><div class="eyebrow" data-i="welcome"></div><h1 id="title"></h1><p data-i="intro"></p><a class="btn" href="#servicios"><span data-i="discover"></span> ↗</a><a class="btn alt" href="#solicitud"><span data-i="requestNav"></span> →</a></div></section><main><div class="wrap"><div class="quick"><a href="#servicios"><span class="circle">◷</span><span><b>Check-out</b><small>~ 11:00</small></span></a><a href="#servicios"><span class="circle">☕</span><span><b data-i="breakfast"></b><small>07:00 – 10:30</small></span></a><a href="#servicios"><span class="circle">♒</span><span><b data-i="pool"></b><small>08:30 – 22:00</small></span></a><a href="#solicitud"><span class="circle">♧</span><span><b data-i="reception"></b><small data-i="extension"></small></span></a></div><section class="section" id="servicios"><div class="heading"><div><div class="tag" data-i="stayTag"></div><h2 data-i="stayTitle"></h2></div><p data-i="staySub"></p></div><div class="grid services" id="services"></div><p class="wifi-note" data-i="wifi"></p></section><section class="section" id="experiencias"><div class="heading"><div><div class="tag" data-i="expTag"></div><h2 data-i="expTitle"></h2></div><p data-i="expSub"></p></div><div class="grid two" id="shows"></div></section><section class="section" id="tours"><div class="heading"><div><div class="tag" data-i="tourTag"></div><h2 data-i="tourTitle"></h2></div><p data-i="tourSub"></p></div><div class="grid three" id="tourCards"></div></section><section class="section"><div class="heading"><div><div class="tag" data-i="wineTag"></div><h2 data-i="wineTitle"></h2></div><p data-i="wineSub"></p></div><div class="grid two" id="wineCards"></div></section><div class="band"><div><div class="tag" data-i="moveTag"></div><h2 data-i="moveTitle"></h2><p data-i="moveSub"></p></div><a class="btn" href="https://wa.me/59895738806" target="_blank" rel="noopener"><span data-i="ask"></span> ↗</a></div></div><section class="request" id="solicitud"><div class="wrap request-grid"><div><div class="tag" data-i="helpTag"></div><h2 data-i="helpTitle"></h2><p data-i="helpSub"></p><p data-i="helpMore"></p></div><form id="form" class="form"><div class="fields"><label><span data-i="name"></span><input name="name" maxlength="100" required autocomplete="name"></label><label><span data-i="room"></span><input name="room" maxlength="30"></label></div><label><span data-i="type"></span><select name="type" id="type"></select></label><label><span data-i="message"></span><textarea name="message" maxlength="1000" required></textarea></label><button class="btn" type="submit"><span data-i="send"></span> ↗</button><p class="note" data-i="notice"></p></form></div></section></main><footer class="footer"><div class="wrap"><span><b>ESPLENDOR CERVANTES</b><br>Soriano 868 · CP 11100 · Montevideo, Uruguay</span><span>+598 2900 1900 · +598 95 738 806<br><a href="https://esplendorcervantes.com" target="_blank" rel="noopener">esplendorcervantes.com ↗</a></span></div></footer><a class="floating" href="https://wa.me/59895738806" target="_blank" rel="noopener">WhatsApp ↗</a><script>
+const data={es:{top:'TU GUÍA PARA UNA ESTADÍA INOLVIDABLE',servicesNav:'Servicios',expNav:'Experiencias',requestNav:'Hacer una solicitud',welcome:'BIENVENIDO A MONTEVIDEO',title:'Tu estadía, <em>a tu manera.</em>',intro:'Todo lo que necesitás para disfrutar de tu visita, en un solo lugar. Estamos para ayudarte.',discover:'Descubrir servicios',breakfast:'Desayuno buffet',pool:'Piscina & bienestar',reception:'Recepción',extension:'Interno 0',stayTag:'TODO A TU ALCANCE',stayTitle:'Tu estadía en el hotel',staySub:'La información esencial para sentirte como en casa.',wifi:'WiFi gratis en todo el hotel',services:[['◷','Check-out','Hasta las 11:00 h aprox.'],['☕','Desayuno buffet','07:00 – 10:30 · Piso 6'],['♒','Piscina, sauna y gym','08:30 – 22:00 · Planta baja'],['♧','Bicicletas','2 horas de cortesía'],['♢','Dispensador de agua','24 horas · Planta baja']],expTag:'CULTURA & GASTRONOMÍA',expTitle:'Una noche para recordar',expSub:'Descubrí el ritmo y los sabores de Uruguay.',shows:[['Primuseum','Jueves a domingo','Tango en vivo en una casona de 1870 en Ciudad Vieja, con colección de antigüedades, menú de 5 pasos y maridaje de vinos nacionales.','Cena show','US$ 85','Traslado ida y vuelta incluido · Show 20:30'],['El Milongón','Lunes a sábado','Una noche con artistas nacionales de milonga, folklore y candombe, reconocida como patrimonio de la cultura uruguaya.','Cena show','US$ 80','Copa show US$ 40 · Sin traslado · Show 20:30']],tourTag:'SALÍ A DESCUBRIR',tourTitle:'Conocé Uruguay',tourSub:'Tours en bus o micro con guía. Consultá por tours privados.',cities:['Montevideo','Punta del Este','Colonia del Sacramento'],card:'Tarjeta',wineTag:'SABORES DE URUGUAY',wineTitle:'Experiencias en bodegas',wineSub:'Consultá en recepción para reservar.',visit:'Visita guiada',tasting:'Visita + degustación',lunch:'Visita + degustación + almuerzo',transfer:'Traslado por persona',pizzNote:'Las tres experiencias incluyen traslado en bus ida y vuelta. Consultá por traslados privados.',bouzaNote:'Almuerzo a la carta. Consultá en recepción.',moveTag:'MOVETE A TU RITMO',moveTitle:'¿Necesitás un traslado?',moveSub:'Autos con tarifas preferenciales · Bicicletas: 24 h US$ 18 / $ 800 · 2 h de cortesía',ask:'Consultar a recepción',helpTag:'ESTAMOS PARA AYUDARTE',helpTitle:'¿Cómo podemos ayudarte?',helpSub:'Contanos qué necesitás y prepararemos un mensaje para recepción por WhatsApp.',helpMore:'Para traslados, reservas o consultas también podés llamar al interno 0.',name:'Nombre',room:'Habitación (opcional)',type:'Tipo de solicitud',types:['Consulta general','Reserva de excursión','Reserva de cena show','Reserva de bodega','Traslado','Alquiler de auto o bicicleta','Otro'],message:'¿En qué podemos ayudarte?',send:'Continuar en WhatsApp',notice:'Se abrirá WhatsApp para que revises y envíes el mensaje. Esta versión aún no guarda solicitudes en un panel.'},en:{top:'YOUR GUIDE TO A MEMORABLE STAY',servicesNav:'Services',expNav:'Experiences',requestNav:'Make a request',welcome:'WELCOME TO MONTEVIDEO',title:'Your stay, <em>your way.</em>',intro:'Everything you need to enjoy your visit, all in one place. We are here to help.',discover:'Explore services',breakfast:'Buffet breakfast',pool:'Pool & wellness',reception:'Reception',extension:'Extension 0',stayTag:'EVERYTHING WITHIN REACH',stayTitle:'Your stay at the hotel',staySub:'The essentials to help you feel at home.',wifi:'Free WiFi throughout the hotel',services:[['◷','Check-out','Around 11:00'],['☕','Buffet breakfast','07:00 – 10:30 · 6th floor'],['♒','Pool, sauna & gym','08:30 – 22:00 · Ground floor'],['♧','Bicycles','2 complimentary hours'],['♢','Water dispenser','24 hours · Ground floor']],expTag:'CULTURE & CUISINE',expTitle:'A night to remember',expSub:'Discover the rhythms and flavors of Uruguay.',shows:[['Primuseum','Thursday to Sunday','Live tango in an 1870 mansion in Ciudad Vieja, with a collection of antiques, a five-course menu and Uruguayan wine pairing.','Dinner show','US$ 85','Round-trip transfer included · Show 20:30'],['El Milongón','Monday to Saturday','An evening with national artists performing milonga, folklore and candombe, recognized as heritage of Uruguayan culture.','Dinner show','US$ 80','Show with drink US$ 40 · No transfer · Show 20:30']],tourTag:'GET OUT AND EXPLORE',tourTitle:'Discover Uruguay',tourSub:'Guided bus or minibus tours. Ask about private tours.',cities:['Montevideo','Punta del Este','Colonia del Sacramento'],card:'Card',wineTag:'TASTE URUGUAY',wineTitle:'Winery experiences',wineSub:'Ask reception to make a reservation.',visit:'Guided visit',tasting:'Visit + tasting',lunch:'Visit + tasting + lunch',transfer:'Transfer per person',pizzNote:'All three experiences include round-trip bus transfer. Ask about private transfers.',bouzaNote:'À la carte lunch. Ask at reception.',moveTag:'TRAVEL AT YOUR OWN PACE',moveTitle:'Need a transfer?',moveSub:'Car rental at preferred rates · Bicycles: 24 h US$ 18 / $ 800 · 2 complimentary hours',ask:'Ask reception',helpTag:'WE ARE HERE TO HELP',helpTitle:'How can we help?',helpSub:'Tell us what you need and we will prepare a WhatsApp message for reception.',helpMore:'For transfers, reservations or questions, you can also call extension 0.',name:'Name',room:'Room number (optional)',type:'Request type',types:['General question','Tour reservation','Dinner show reservation','Winery reservation','Transfer','Car or bike rental','Other'],message:'How can we help?',send:'Continue to WhatsApp',notice:'WhatsApp will open so you can review and send the message. This version does not yet save requests to a dashboard.'},pt:{top:'SEU GUIA PARA UMA ESTADIA INESQUECÍVEL',servicesNav:'Serviços',expNav:'Experiências',requestNav:'Fazer uma solicitação',welcome:'BEM-VINDO A MONTEVIDÉU',title:'Sua estadia, <em>do seu jeito.</em>',intro:'Tudo o que você precisa para aproveitar sua visita, em um só lugar. Estamos aqui para ajudar.',discover:'Conhecer serviços',breakfast:'Café da manhã buffet',pool:'Piscina & bem-estar',reception:'Recepção',extension:'Ramal 0',stayTag:'TUDO AO SEU ALCANCE',stayTitle:'Sua estadia no hotel',staySub:'As informações essenciais para você se sentir em casa.',wifi:'WiFi gratuito em todo o hotel',services:[['◷','Check-out','Por volta das 11h'],['☕','Café da manhã buffet','07h – 10h30 · 6º andar'],['♒','Piscina, sauna e academia','08h30 – 22h · Térreo'],['♧','Bicicletas','2 horas de cortesia'],['♢','Bebedouro','24 horas · Térreo']],expTag:'CULTURA & GASTRONOMIA',expTitle:'Uma noite inesquecível',expSub:'Descubra os ritmos e sabores do Uruguai.',shows:[['Primuseum','Quinta a domingo','Tango ao vivo em um casarão de 1870 em Ciudad Vieja, com coleção de antiguidades, menu de 5 etapas e harmonização com vinhos nacionais.','Jantar show','US$ 85','Transporte de ida e volta incluído · Show 20h30'],['El Milongón','Segunda a sábado','Uma noite com artistas nacionais de milonga, folclore e candombe, reconhecida como patrimônio da cultura uruguaia.','Jantar show','US$ 80','Show com bebida US$ 40 · Sem transporte · Show 20h30']],tourTag:'SAIA PARA DESCOBRIR',tourTitle:'Conheça o Uruguai',tourSub:'Passeios de ônibus ou micro com guia. Consulte sobre passeios privados.',cities:['Montevidéu','Punta del Este','Colônia do Sacramento'],card:'Cartão',wineTag:'SABORES DO URUGUAI',wineTitle:'Experiências em vinícolas',wineSub:'Consulte a recepção para reservar.',visit:'Visita guiada',tasting:'Visita + degustação',lunch:'Visita + degustação + almoço',transfer:'Translado por pessoa',pizzNote:'As três experiências incluem translado de ida e volta em ônibus. Consulte sobre traslados privados.',bouzaNote:'Almoço à la carte. Consulte a recepção.',moveTag:'MOVA-SE NO SEU RITMO',moveTitle:'Precisa de um traslado?',moveSub:'Aluguel de carros com tarifas preferenciais · Bicicletas: 24 h US$ 18 / $ 800 · 2 h de cortesia',ask:'Consulte a recepção',helpTag:'ESTAMOS AQUI PARA AJUDAR',helpTitle:'Como podemos ajudar?',helpSub:'Conte-nos o que precisa e prepararemos uma mensagem para a recepção pelo WhatsApp.',helpMore:'Para traslados, reservas ou dúvidas, você também pode ligar para o ramal 0.',name:'Nome',room:'Quarto (opcional)',type:'Tipo de solicitação',types:['Dúvida geral','Reserva de passeio','Reserva de jantar show','Reserva de vinícola','Traslado','Aluguel de carro ou bicicleta','Outro'],message:'Como podemos ajudar?',send:'Continuar no WhatsApp',notice:'O WhatsApp será aberto para você revisar e enviar a mensagem. Esta versão ainda não salva solicitações em um painel.'}};
+let lang='es';function setLang(l){lang=l;let d=data[l];document.documentElement.lang=l;document.querySelectorAll('[data-i]').forEach(e=>e.textContent=d[e.dataset.i]);document.querySelector('#title').innerHTML=d.title;document.querySelectorAll('.languages button').forEach(e=>{e.classList.toggle('active',e.id===l);e.setAttribute('aria-pressed',String(e.id===l))});document.querySelector('#services').innerHTML=d.services.map(x=>`<div class="card service"><div class="sym">${x[0]}</div><b>${x[1]}</b><small>${x[2]}</small></div>`).join('');document.querySelector('#shows').innerHTML=d.shows.map(x=>`<article class="card"><span class="badge">${x[1]}</span><div class="tag">DINNER SHOW</div><h3>${x[0]}</h3><p>${x[2]}</p><div class="row"><span>${x[3]}</span><strong>${x[4]}</strong></div><p class="note">${x[5]}</p></article>`).join('');let p=[[30,33],[50,55],[75,80]];document.querySelector('#tourCards').innerHTML=d.cities.map((c,i)=>`<article class="card"><div class="num">0${i+1}.</div><h3>${c}</h3><div class="row"><span class="price">US$ ${p[i][0]}</span><span>${d.card}: US$ ${p[i][1]}</span></div></article>`).join('');document.querySelector('#wineCards').innerHTML=`<article class="card"><div class="tag">VINOS · WINE</div><h3>Pizzorno</h3><div class="row"><span>${d.tasting}</span><strong>US$ 52</strong></div><div class="row"><span>${d.lunch}</span><strong>US$ 95</strong></div><div class="row"><span>One Day Tour · Pizzorno & Spinoglio</span><strong>US$ 145</strong></div><p class="note">${d.pizzNote}</p></article><article class="card"><div class="tag">VINOS · WINE</div><h3>Bouza</h3><div class="row"><span>${d.visit}</span><strong>$ 800</strong></div><div class="row"><span>${d.tasting}</span><strong>$ 1950</strong></div><div class="row"><span>${d.transfer}</span><strong>$ 770</strong></div><p class="note">${d.bouzaNote}</p></article>`;document.querySelector('#type').innerHTML=d.types.map(t=>`<option>${t}</option>`).join('')};setLang('es');document.querySelector('#form').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target),d=data[lang];const msg=`${d.helpTitle}\n${d.name}: ${f.get('name')}\n${d.room}: ${f.get('room')||'—'}\n${d.type}: ${f.get('type')}\n${d.message}: ${f.get('message')}`;window.open('https://wa.me/59895738806?text='+encodeURIComponent(msg),'_blank','noopener')});
+</script></body></html>
